@@ -51,14 +51,28 @@
 
 //Zadacha4
 
-int n=Convert.ToInt32(Console.WriteLine());
-digits (n);
-void digits(int n)
-{
-    if (n < 10)
-    {
-        return n;
-    }
-    digits(n / 10);
-    Console.Write(" " + n % 10);
-}
+// int n=Convert.ToInt32(Console.WriteLine());
+// digits (n);
+// void digits(int n)
+// {
+//     if (n < 10)
+//     {
+//         return n;
+//     }
+//     digits(n / 10);
+//     Console.Write(" " + n % 10);
+// }
+
+//Zadacha5
+// int chapana =Convert.ToInt32(Console.ReadLine());
+// int reverse =ReverseNumber(chapana);
+// System.Console.WriteLine(reverse);
+// int ReverseNumber (int a)
+// {
+//     int rev=0;
+//     for (int i = a; i > 0; i/=10)
+//     {
+//         rev=rev*10+i%10;
+//     }
+//     return rev;
+// }
