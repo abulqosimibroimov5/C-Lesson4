@@ -82,19 +82,35 @@
 
 //Zadacha6
 
-int a = Convert.ToInt32(Console.ReadLine());
-int b = Convert.ToInt32(Console.ReadLine());
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
 
-even(a, b);
-void even(int a, int b)
+// even(a, b);
+// void even(int a, int b)
+// {
+//     if (a > b)
+//     {
+//         return;
+//     }
+//     if (a % 2 == 0)
+//     {
+//         Console.Write(a + " ");
+//     }
+//     even(a + 1, b);
+// }
+
+
+//Zadacha7
+
+int a =Convert.ToInt32(Console.ReadLine());
+System.Console.WriteLine(IsFak(a));
+
+int IsFak(int a)
 {
-    if (a > b)
+    int sum =1;
+    for (int i = 1; i <=a; i++)
     {
-        return;
+        sum*=i;
     }
-    if (a % 2 == 0)
-    {
-        Console.Write(a + " ");
-    }
-    even(a + 1, b);
+    return sum;
 }
