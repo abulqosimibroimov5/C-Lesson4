@@ -1,0 +1,64 @@
+﻿// //Zadacha1
+
+// int a = Convert.ToInt32(Console.ReadLine());
+
+// power(a);
+
+// int power(int a)
+// {
+//     int cnt = 1;
+
+//     for (int i = 1; i <= a; i++)
+//     {
+//         Console.Write(i + " ");
+//     }
+
+//     return cnt;
+// }
+//Zadacha2
+
+// int a = Convert.ToInt32(Console.ReadLine());
+
+// power(a);
+
+// int power(int a)
+// {
+//     int cnt = 1;
+
+//     for (int i = a; i >= 1; i--)
+//     {
+//         Console.Write(i + " ");
+//     }
+
+//     return cnt;
+// }
+
+//Zadacha3
+
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine(sum(n));
+
+// int sum(int n)
+// {
+//     if (n == 0)
+//     {
+//         return 0;
+//     }
+
+//     return n + sum(n - 1);
+// }
+
+//Zadacha4
+
+int n=Convert.ToInt32(Console.WriteLine());
+digits (n);
+void digits(int n)
+{
+    if (n < 10)
+    {
+        return n;
+    }
+    digits(n / 10);
+    Console.Write(" " + n % 10);
+}
