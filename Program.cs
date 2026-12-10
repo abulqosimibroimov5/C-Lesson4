@@ -102,15 +102,32 @@
 
 //Zadacha7
 
-int a =Convert.ToInt32(Console.ReadLine());
-System.Console.WriteLine(IsFak(a));
+// int a =Convert.ToInt32(Console.ReadLine());
+// System.Console.WriteLine(IsFak(a));
 
-int IsFak(int a)
-{
-    int sum =1;
-    for (int i = 1; i <=a; i++)
-    {
-        sum*=i;
-    }
-    return sum;
-}
+// int IsFak(int a)
+// {
+//     int sum =1;
+//     for (int i = 1; i <=a; i++)
+//     {
+//         sum*=i;
+//     }
+//     return sum;
+// }
+
+
+//Zadacha8
+
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
+// System.Console.WriteLine(sum);
+
+// int Power(int a, int b)
+// {
+//     int sum =1;
+//     for (int i = 1; i <=b; i++)
+//     {
+//      sum*=a;   
+//     }
+//     return sum;
+// }
