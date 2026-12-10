@@ -131,3 +131,18 @@
 //     }
 //     return sum;
 // }
+
+//Zadacha10
+
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
+// bool faster =Isfaster(a,b);
+// System.Console.WriteLine(faster);
+// bool Isfaster (int a, int b)
+// {
+//     if (a < b)
+//     {
+//         return true;
+//     }
+//     return false;
+// }
